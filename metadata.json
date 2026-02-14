@@ -1,0 +1,7 @@
+{
+  "name": "INF382-2026-0-Lab4-Grupo6",
+  "description": "Una aplicación de soporte a la banca digital para personas naturales con una interfaz moderna, intuitiva y segura.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
